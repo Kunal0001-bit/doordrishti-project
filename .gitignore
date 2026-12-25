@@ -1,0 +1,24 @@
+# Secrets and local config, never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Datasets and training runs, too large for git
+data/
+runs/
+*.zip
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
